@@ -40,3 +40,9 @@ Integrate this model into email security systems to:
 - **Scale across enterprise** by deploying as a cloud-based API service for organization-wide email protection
 
 **Next Steps**: Implement deep learning models (LSTM, BERT) to achieve 98%+ accuracy, add multi-language support, integrate real-time threat intelligence feeds, and deploy as a microservice for email platforms (Gmail, Outlook, corporate mail servers).
+
+### Let’s Connect:
+If you’re interested in collaborating, discussing my work, or just connecting on data science, feel free to reach out!
+
+- **Email:** poisedconsult@gmail.com  
+- **LinkedIn:** https://www.linkedin.com/in/babatunde-joel-etu/
