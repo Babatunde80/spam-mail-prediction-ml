@@ -1,4 +1,6 @@
 # Spam Mail Detection ML for General Security
+<img width="1536" height="1024" alt="Copilot_20260219_105842" src="https://github.com/user-attachments/assets/1539ac06-3016-4ac5-ba26-fabe9a540253" />
+
 
 ## Project Overview
 A machine learning-based system for identifying spam and legitimate emails using natural language processing. This project leverages **Supervised Machine Learning** algorithms and advanced text processing techniques to provide accurate email classification, supporting email security and user productivity.
